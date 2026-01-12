@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# data / media (never push)
+data/
+dataset/
+media/
+images/
+videos/
+*.bag
+*.mp4
+*.mov
+*.avi
+*.npy
+*.npz
+*.pt
+*.pth
+data/
